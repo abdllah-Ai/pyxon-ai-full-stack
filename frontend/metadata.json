@@ -1,0 +1,8 @@
+
+{
+  "name": "Pyxon AI Document Parser Demo",
+  "description": "A high-performance document parsing demo featuring intelligent chunking strategy selection, full Arabic support with diacritics, and semantic search integration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

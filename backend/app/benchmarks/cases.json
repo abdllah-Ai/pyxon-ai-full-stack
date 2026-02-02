@@ -1,0 +1,23 @@
+{
+  "cases": [
+    {
+      "id": "ar_diacritics_1",
+      "doc_path": "app/benchmarks/data/arabic_diacritics.txt",
+      "filetype": "txt",
+      "queries": [
+        {"q": "ما هو التَّشْكِيلُ؟", "expected_spans": ["يُعَدُّ التَّشْكِيلُ", "التَّشْكِيلُ"]},
+        {"q": "ما هو التشكيل؟", "expected_spans": ["يُعَدُّ التَّشْكِيلُ", "التَّشْكِيلُ"]},
+        {"q": "كيف تساعد التجزئة على الفهم؟", "expected_spans": ["تُحَافِظُ عَلَى تَمَاسُكِ المَعْنَى", "تماسك"]}
+      ]
+    },
+    {
+      "id": "en_report_1",
+      "doc_path": "app/benchmarks/data/english_report.txt",
+      "filetype": "txt",
+      "queries": [
+        {"q": "What is dynamic chunking?", "expected_spans": ["Dynamic chunking uses document structure"]},
+        {"q": "Where are chunks stored?", "expected_spans": ["vector database", "SQL database"]}
+      ]
+    }
+  ]
+}

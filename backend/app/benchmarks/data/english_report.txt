@@ -1,0 +1,11 @@
+Section 1: Overview
+
+This report describes an AI-powered document parser for Retrieval-Augmented Generation (RAG) pipelines.
+
+Section 2: Chunking
+
+Fixed chunking uses a stable token window. Dynamic chunking uses document structure such as headings and sections.
+
+Section 3: Storage
+
+Chunks are stored in a vector database for semantic retrieval and in a SQL database for metadata queries.
